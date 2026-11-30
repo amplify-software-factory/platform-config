@@ -1,0 +1,15 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Dependencies
+node_modules/
+
+# NOTE: `amplify_outputs.json` is deliberately NOT ignored here. Every client repo ignores it
+# because CI owns it; this is the repo CI writes it to, so ignoring it would empty the seam.

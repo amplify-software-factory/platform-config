@@ -1,0 +1,14 @@
+{
+  "documents": {
+    "PRIVACY_POLICY": {
+      "current": null,
+      "locales": [],
+      "description": "What we collect and keep. Accepted at sign-up. Not yet authored."
+    },
+    "TERMS_OF_USE": {
+      "current": null,
+      "locales": [],
+      "description": "The terms of using the product. Accepted at sign-up. Not yet authored."
+    }
+  }
+}
