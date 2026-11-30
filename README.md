@@ -76,6 +76,9 @@ Needs `GITHUB_TOKEN` with read access to this repo. Details in
 
 ## Start a new project from this repo
 
+`npx create-amplify-software-factory <folder>` does steps 1 and 2 for this repo and the other template layers
+(backend, web, .kiro) at once, and commits the result. The steps below are the same work by hand.
+
 1. Clone it and keep its history, so template updates merge cleanly later:
    `git clone git@github.com:amplify-software-factory/platform-config.git platform-config`, then
    `git remote rename origin template`.
